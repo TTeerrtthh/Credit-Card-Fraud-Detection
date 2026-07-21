@@ -1,4 +1,4 @@
-# 💳 Credit Card Fraud Detection Using Machine Learning
+<img width="690" height="490" alt="c3e37219-5ec5-4c68-9e48-e6721f2583d3" src="https://github.com/user-attachments/assets/e484043b-4cee-4823-b74a-8163bde1576d" /># 💳 Credit Card Fraud Detection Using Machine Learning
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange?logo=scikitlearn)
@@ -183,31 +183,21 @@ Example:
 ```markdown
 ## Fraud Distribution
 
-![Fraud Distribution](images/class_distribution.png)
+<img width="690" height="490" alt="c3e37219-5ec5-4c68-9e48-e6721f2583d3" src="https://github.com/user-attachments/assets/cfe3f332-c24c-4091-8849-dfdeab429b62" />
+
 
 ---
 
 ## Correlation Heatmap
 
-![Heatmap](images/heatmap.png)
-
----
-
-## ROC Curve
-
-![ROC](images/roc_curve.png)
-
----
-
-## Confusion Matrix
-
-![Confusion Matrix](images/confusion_matrix.png)
+<img width="989" height="590" alt="2ce4852e-39ce-4afd-b7ec-666ac12042d8" src="https://github.com/user-attachments/assets/536da6ce-eaf9-4bcf-837f-f9f0fdd835e6" />
 
 ---
 
 ## Model Comparison
 
-![Comparison](images/comparison_chart.png)
+<img width="1189" height="590" alt="e0590d82-20cb-437b-858d-5deb97185731" src="https://github.com/user-attachments/assets/f3641603-4c6b-427c-9e97-d20d73c821ac" />
+
 ```
 
 ---
