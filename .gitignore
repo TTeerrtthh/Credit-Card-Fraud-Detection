@@ -1,0 +1,14 @@
+# Dataset
+dataset/*.csv
+dataset/*.npy
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
