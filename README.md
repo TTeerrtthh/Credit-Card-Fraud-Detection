@@ -1,4 +1,4 @@
-<img width="690" height="490" alt="c3e37219-5ec5-4c68-9e48-e6721f2583d3" src="https://github.com/user-attachments/assets/e484043b-4cee-4823-b74a-8163bde1576d" /># 💳 Credit Card Fraud Detection Using Machine Learning
+# 💳 Credit Card Fraud Detection Using Machine Learning
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange?logo=scikitlearn)
